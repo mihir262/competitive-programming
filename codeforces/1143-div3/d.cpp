@@ -22,7 +22,10 @@ void solve(){
 
     ll moves = 0;
     for(auto &[x, num]: cnt){
-        if(num > 1){
+        if(x == 1 << 30){
+            moves += num*(num-1)/2;
+        } 
+        else if(num > 1) {
             moves += (num-1);
             __int128 xp = x + (x&(-x));
             cnt[xp] += (num-1);
