@@ -1,12 +1,34 @@
 # Test-case text files
 *.txt
 
-# Compiled executables 
+# Compiled executables and object files
 *.out
 *.exe
 *.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.bin
+*.class
+*.jar
 
-# Extensionless binaries from `g++ x.cpp -o x` (a, b, c, c1, ...)
+# Extensionless binaries from `g++ x.cpp -o x`.
 [a-zA-Z]
 [a-zA-Z][0-9]
 [a-zA-Z][0-9][0-9]
+
+# Competitive-programming problem executables produced without an extension.
+**/[0-9][0-9][0-9][a-z]
+**/[0-9][0-9][0-9][0-9][a-z]
+**/[0-9][0-9][0-9][0-9][0-9][a-z]
+codeforces/1475b
+codeforces/1846d
+codeforces/2178a
+codeforces/748a
+codeforces/748b
+codeforces/753a
+cses/bitstrings
+cses/trailingzeros
+cses/twosets
